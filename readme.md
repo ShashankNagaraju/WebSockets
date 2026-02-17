@@ -1,39 +1,25 @@
-# WebSockets Testing Repository
 
-A learning project to understand and explore WebSocket fundamentals and implementation.
+# WebSockets
 
-## Overview
+## What is WebSockets?
 
-This repository contains experiments and examples for learning WebSocket communication protocols. It includes sample implementations to understand real-time bidirectional communication between clients and servers.
+WebSockets is a communication protocol that provides full-duplex (two-way) communication channels over a single TCP connection. It enables real-time data exchange between a client and server with lower latency and reduced overhead.
 
-## Purpose
+## Key Differences
 
-- Learn WebSocket basics and concepts
-- Practice implementing WebSocket connections
-- Explore client-server communication patterns
-- Test WebSocket features and use cases
+| Feature | WebSockets | HTTP | REST |
+|---------|-----------|------|------|
+| **Connection** | Persistent | Request-response | Request-response |
+| **Latency** | Low, real-time | Higher latency | Higher latency |
+| **Data Flow** | Bidirectional | Client → Server | Client → Server |
+| **Overhead** | Minimal headers | Full HTTP headers | Full HTTP headers |
+| **Use Case** | Real-time apps | Static content | API calls |
 
-## Getting Started
+## Common Use Cases
 
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Run the examples: `npm start`
-
-## Project Structure
-
-```
-
-```
-
-## Technologies
-
-- WebSocket library (ws, Socket.io, etc.)
-
-## Resources
-
-- [MDN WebSocket Documentation](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket)
-- [WebSocket RFC 6455](https://tools.ietf.org/html/rfc6455)
-
-## License
-
-MIT
+- Real-time chat applications
+- Live notifications
+- Collaborative tools
+- Live dashboards
+- Online gaming
+- Stock market tickers
