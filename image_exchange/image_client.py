@@ -10,7 +10,7 @@ async def receive_messages(websocket):
             if message.startswith("IMG:"):
                 image_data = base64.b64decode(message[4:])
                 Path("received_from_server.jpg").write_bytes(image_data)
-                print("\n📥 Image received from server → saved as received_from_server.jpg")
+                print("\nImage received from server → saved as received_from_server.jpg")
             else:
                 print(f"\nServer says: {message}")
  
